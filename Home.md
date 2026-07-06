@@ -1,5 +1,3 @@
-# DiGi.Geometry.Visual Wiki
-
 Presentation and rendering helpers for 2D/3D geometric primitives, allowing visual representation of raw mathematical coordinate structures.
 
 * **Target Framework:** `netstandard2.0`
