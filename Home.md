@@ -2,6 +2,8 @@
 
 Presentation and rendering helpers for 2D/3D geometric primitives, allowing visual representation of raw mathematical coordinate structures.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
